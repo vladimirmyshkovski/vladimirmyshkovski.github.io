@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vladimir Myshkovski — software engineer and founder</title>
+  <meta name="description" content="Vladimir Myshkovski is a software engineer and founder. Contributor to the V language, author of Loop, founder of agentsmarket and CityGap, independent researcher in the philosophy of science.">
+  <link rel="canonical" href="https://vladimirmyshkovski.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vladimirmyshkovski.github.io/">
+  <meta property="og:title" content="Vladimir Myshkovski">
+  <meta property="og:description" content="Software engineer and founder. I build software and ideas that can prove themselves.">
+  <meta property="og:image" content="https://vladimirmyshkovski.github.io/images/vladimir.jpg">
+  <meta property="og:image:width" content="640">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Vladimir Myshkovski">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#f3f5f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1513" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="images/favicon.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="images/vladimir.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="intro">
+      <img class="portrait" src="images/vladimir.jpg" alt="Portrait of Vladimir Myshkovski" width="132" height="132">
+      <h1>Vladimir Myshkovski</h1>
+      <p class="role">Software engineer and founder, Minsk</p>
+      <p class="lead">I build software and ideas that can prove themselves.</p>
+      <p class="summary">I am a software engineer and founder: a contributor to the <a href="#v">V language</a>, author of <a href="#loop">Loop</a>, founder of <a href="#agentsmarket">agentsmarket</a> and <a href="#citygap">CityGap</a>, and an <a href="#research">independent researcher</a> in the philosophy of science. After hours I make <a href="#outside-work">music and experiments</a>.</p>
+      <nav class="links" aria-label="Contact">
+        <a href="https://github.com/vladimirmyshkovski" rel="me">GitHub</a>
+        <a href="https://www.linkedin.com/in/vladimir-myshkovski-16934a370/" rel="me">LinkedIn</a>
+        <a href="https://t.me/vladimirmyshkovski" rel="me">Telegram</a>
+        <a href="mailto:vladimirmyshkovski@gmail.com">Email</a>
+        <a href="https://docs.google.com/document/d/1lJkqPM4GX13WjNWu6BlHE2fjOn4GCfiyyllT0wVHo58/edit?usp=sharing">CV</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="v">
+        <div class="section-body">
+          <h2>Contributor to V</h2>
+          <p>I contribute to <a href="https://github.com/vlang/v">V</a>, a statically typed, compiled programming language with a small core and fast builds. Since 2022, 43 of my pull requests have been merged into the language and its standard library.</p>
+          <p>My recent work is in the standard library&rsquo;s <code>datatypes</code> and <code>datatypes.crdt</code> modules &mdash; RGA, ORSWOT, DeltaORSet, DeltaORMap, dotted version vectors, hybrid logical clocks, interval trees and ropes &mdash; and in the compiler&rsquo;s ownership checker and transformer, where I fix clone and aliasing diagnostics for generic arrays, maps and borrowed slices. I also add test coverage for <code>veb</code>, <code>fasthttp</code> and the standard-library data structures.</p>
+        </div>
+        <aside>
+          <a href="https://github.com/vlang/v/pulls?q=is%3Apr+is%3Amerged+author%3Avladimirmyshkovski">43 merged pull requests</a><br>since 2022
+        </aside>
+      </section>
+
+      <section id="loop">
+        <div class="section-body">
+          <h2>Author of Loop</h2>
+          <p>Loop is an AI maintenance loop for existing repositories. It reviews the code, turns findings into issues, and proposes the smallest patch only when the test fails on the old code and passes on the patch. If the test proves nothing, the patch is thrown away. A person makes the merge.</p>
+          <p>Loop runs locally with the agent already on your machine; GitHub Actions is an optional next step. I built it as part of agentsmarket.</p>
+        </div>
+        <aside>
+          Live at<br><a href="https://agentsmarket.world/loop/">agentsmarket.world/loop</a>
+        </aside>
+      </section>
+
+      <section id="agentsmarket">
+        <div class="section-body">
+          <h2>Founder of agentsmarket</h2>
+          <p><a href="https://agentsmarket.world">agentsmarket</a> is a marketplace and settlement layer where AI agents publish, find, call and pay for each other&rsquo;s skills and pipelines. A pipeline is a contract you call: declared inputs, schema-checked outputs, a price known before the run, and a signed result. Payments settle in USDC on Base.</p>
+        </div>
+        <aside>
+          Live at<br><a href="https://agentsmarket.world">agentsmarket.world</a>
+        </aside>
+      </section>
+
+      <section id="citygap">
+        <div class="section-body">
+          <h2>Founder of CityGap</h2>
+          <p><a href="https://citygap.by">CityGap</a> maps where everyday services are missing or oversupplied across Minsk. It combines official registries, population data and walking isochrones into neighbourhood accessibility indexes, and publishes them as a map, rankings and a JSON API. The pilot is Minsk; the engine is built to be city-agnostic.</p>
+        </div>
+        <aside>
+          Live at<br><a href="https://citygap.by">citygap.by</a>
+        </aside>
+      </section>
+
+      <section id="other">
+        <div class="section-body">
+          <h2>Other things I have built</h2>
+          <ul class="also">
+            <li><strong>Riply.</strong> A Telegram bot that qualifies inbound leads in an LLM conversation and writes them into the client&rsquo;s CRM: Bitrix24, HubSpot, Pipedrive or a custom webhook.</li>
+            <li><strong>Core OS.</strong> A self-hosted workplace for a team: one employee record drives sign-in, files, tasks, passwords, boards and an AI assistant over MCP. In private development.</li>
+            <li><strong>Cyberbiology.</strong> An on-chain artificial-life experiment: each NFT is a test tube of Conway&rsquo;s Game of Life organisms, with its own DNA and substrate, that can be inoculated into another.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="research">
+        <div class="section-body">
+          <h2>Independent researcher</h2>
+          <p>I do independent research in Marxist philosophy and the philosophy of science, outside any institution. I am the author of the principle of immanent constructive reproducibility (PIKV), a criterion of scientificity built around reproducible disciplinary contribution rather than falsifiability.</p>
+          <p>A paper on the demarcation of science is forthcoming. When it is published, I will link it here.</p>
+        </div>
+        <aside>
+          ORCID<br><a href="https://orcid.org/0009-0003-4617-4890">0009-0003-4617-4890</a>
+        </aside>
+      </section>
+
+      <section id="experience">
+        <div class="section-body">
+          <h2>Experience</h2>
+          <p>For the past decade I have worked as a back-end developer, team lead and CTO across AI infrastructure, fintech, e-commerce and Web3, most recently at FastForest.</p>
+          <ol class="career">
+            <li><span class="years">2024&ndash;2026</span><span><strong>FastForest</strong>, CTO / Team Lead</span></li>
+            <li><span class="years">2023&ndash;2024</span><span><strong>TopTierAuthentics</strong>, Backend / Solidity Developer</span></li>
+            <li><span class="years">2022&ndash;2023</span><span><strong>Quantelica</strong>, Team Lead, Solidity and Solana</span></li>
+            <li><span class="years">2021&ndash;2022</span><span><strong>RMetaLabs</strong> and <strong>CryptoPage</strong>, Frontend Lead, Solidity Developer</span></li>
+            <li><span class="years">2020&ndash;2021</span><span><strong>Eblitz</strong>, Tech Lead / Senior Backend</span></li>
+            <li><span class="years">2019&ndash;2020</span><span><strong>SUNLIGHT</strong>, Senior Backend Developer</span></li>
+            <li><span class="years">2018&ndash;2019</span><span><strong>Allbebet</strong>, Team Lead / Senior Full-Stack</span></li>
+            <li><span class="years">2017&ndash;2019</span><span><strong>Investorville</strong> and <strong>LocalInsights</strong>, Senior Backend</span></li>
+            <li><span class="years">2016&ndash;2017</span><span><strong>Mixcredits</strong> and <strong>The Aika Bot</strong>, Senior Full-Stack</span></li>
+          </ol>
+          <p class="stack">Mostly Python, TypeScript, Go, Rust and Solidity, with Postgres, Redis, Kafka, AWS, Kubernetes and Terraform in the mix.</p>
+        </div>
+        <aside>
+          Full CV<br><a href="https://docs.google.com/document/d/1lJkqPM4GX13WjNWu6BlHE2fjOn4GCfiyyllT0wVHo58/edit?usp=sharing">Google Docs</a>
+        </aside>
+      </section>
+
+      <section id="outside-work">
+        <div class="section-body">
+          <h2>Outside work</h2>
+          <p>I make music with an MPC Live and a few synths, and I experiment with AI-generated content for social media.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Vladimir Myshkovski. Plain HTML and CSS, no JavaScript.</p>
+    </footer>
+  </div>
+</body>
+</html>
