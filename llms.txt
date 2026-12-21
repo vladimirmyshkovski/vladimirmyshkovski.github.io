@@ -4,7 +4,7 @@
 
 ## About
 
-Vladimir Myshkovski is a software engineer and founder: a contributor to the V programming language, author of Loop, founder of agentsmarket and CityGap, and an independent researcher in Marxist philosophy and the philosophy of science. Outside work he makes music, experiments with AI-generated content for social media, and has designed and sewn clothes.
+Vladimir Myshkovski is a software engineer and founder: a contributor to the V programming language, author of Loop, founder of agentsmarket and CityGap, and an independent researcher in Marxist philosophy and the philosophy of science. Outside work he makes music in Bitwig and on an MPC Live, has painted and sewn clothes, keeps a YouTube channel of music albums and playlists, and experiments with AI-generated content for social media.
 
 ## Work
 
@@ -28,5 +28,6 @@ A decade in commercial software as a back-end developer, team lead and CTO acros
 - GitHub: https://github.com/vladimirmyshkovski
 - LinkedIn: https://www.linkedin.com/in/vladimir-myshkovski-16934a370/
 - Telegram: https://t.me/vladimir_myshkovski
+- YouTube: https://www.youtube.com/@VMd154
 - Email: vladimirmyshkovski@gmail.com
 - CV: https://docs.google.com/document/d/1lJkqPM4GX13WjNWu6BlHE2fjOn4GCfiyyllT0wVHo58/edit?usp=sharing
