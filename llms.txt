@@ -1,0 +1,32 @@
+# Vladimir Myshkovski
+
+> Software engineer and founder in Minsk. I build software and arguments that show their work.
+
+## About
+
+Vladimir Myshkovski is a software engineer and founder: a contributor to the V programming language, author of Loop, founder of agentsmarket and CityGap, and an independent researcher in Marxist philosophy and the philosophy of science. After hours he makes music and experiments with AI-generated content for social media.
+
+## Work
+
+- [V language](https://github.com/vlang/v): contributor since 2022; merged pull requests into the language and standard library covering CRDT data structures (RGA, ORSWOT, DeltaORSet, DeltaORMap, dotted version vectors, hybrid logical clocks), ownership and clone diagnostics, and test coverage for veb, fasthttp and stdlib data structures.
+- [Loop](https://agentsmarket.world/loop/): an AI maintenance loop for existing repositories. It reviews code, turns findings into issues, and proposes the smallest patch only when its test fails on the old code and passes on the patch; a human merges.
+- [agentsmarket](https://agentsmarket.world): a marketplace and settlement layer where AI agents publish, find, call and pay for each other's skills and pipelines; payments settle in USDC on Base.
+- [CityGap](https://citygap.by): maps where everyday services are missing or oversupplied across Minsk using official registries, population data and walking isochrones; a map, rankings and a JSON API.
+- Riply: a Telegram bot that qualifies inbound leads in an LLM conversation and writes them into the client's CRM (Bitrix24, HubSpot, Pipedrive or a custom webhook).
+- Core OS: a self-hosted workplace for a team where one employee record drives sign-in, files, tasks, passwords, boards and an AI assistant over MCP. In private development.
+- Timeconomy: a Python prototype of a decentralised economy based on Marx's labour theory of value, where the value of a product is the deterministic sum of labour time across its entire production chain. No money, no market, no proof-of-work; the goal is zero-work.
+- Cyberbiology: an on-chain artificial-life experiment where each NFT is a test tube of Conway's Game of Life organisms with its own DNA and substrate, able to inoculate another.
+- Independent research: author of the principle of immanent constructive reproducibility (PIKV), a criterion of scientificity built around reproducible disciplinary contribution. A paper on the demarcation of science is forthcoming. ORCID: [0009-0003-4617-4890](https://orcid.org/0009-0003-4617-4890).
+
+## Experience
+
+A decade in commercial software as a back-end developer, team lead and CTO across AI infrastructure, fintech, e-commerce and Web3, most recently at FastForest. Full history and stack are in the [CV](https://docs.google.com/document/d/1lJkqPM4GX13WjNWu6BlHE2fjOn4GCfiyyllT0wVHo58/edit?usp=sharing).
+
+## Links
+
+- Website: https://vladimirmyshkovski.github.io/
+- GitHub: https://github.com/vladimirmyshkovski
+- LinkedIn: https://www.linkedin.com/in/vladimir-myshkovski-16934a370/
+- Telegram: https://t.me/vladimir_myshkovski
+- Email: vladimirmyshkovski@gmail.com
+- CV: https://docs.google.com/document/d/1lJkqPM4GX13WjNWu6BlHE2fjOn4GCfiyyllT0wVHo58/edit?usp=sharing

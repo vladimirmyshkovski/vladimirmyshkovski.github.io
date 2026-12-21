@@ -1,0 +1,36 @@
+name: Update V pull request count
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch merged pull request count and update index.html
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count="$(gh api -X GET search/issues -f q='repo:vlang/v author:vladimirmyshkovski is:pr is:merged' --jq .total_count)"
+          echo "Merged pull requests: ${count}"
+          python3 scripts/update_v_prs.py "${count}"
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- index.html; then
+            echo "Count unchanged."
+            exit 0
+          fi
+          count="$(grep -oE '<span data-v-prs>[0-9]+' index.html | head -n 1 | grep -oE '[0-9]+$')"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Update V merged pull request count to ${count}"
+          git push
