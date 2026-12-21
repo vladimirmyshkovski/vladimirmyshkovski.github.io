@@ -4,7 +4,7 @@
 
 ## About
 
-Vladimir Myshkovski is a software engineer and founder: a contributor to the V programming language, author of Loop, founder of agentsmarket and CityGap, and an independent researcher in Marxist philosophy and the philosophy of science. Outside work he makes music in Bitwig and on an MPC Live, has painted and sewn clothes, keeps a YouTube channel of music albums and playlists, and experiments with AI-generated content for social media.
+Vladimir Myshkovski is a software engineer and founder: a contributor to the V programming language, author of Loop and PDataHub, founder of agentsmarket and CityGap, and an independent researcher in Marxist philosophy and the philosophy of science. Outside work he makes music in Bitwig and on an MPC Live, has painted and sewn clothes, keeps a YouTube channel of music albums and playlists, and experiments with AI-generated content for social media.
 
 ## Work
 
@@ -12,6 +12,7 @@ Vladimir Myshkovski is a software engineer and founder: a contributor to the V p
 - [Loop](https://agentsmarket.world/loop/): an AI maintenance loop for existing repositories. It reviews code, turns findings into issues, and proposes the smallest patch only when its test fails on the old code and passes on the patch; a human merges.
 - [agentsmarket](https://agentsmarket.world): a marketplace and settlement layer where AI agents publish, find, call and pay for each other's skills and pipelines; payments settle in USDC on Base.
 - [CityGap](https://citygap.by): maps where everyday services are missing or oversupplied across Minsk using official registries, population data and walking isochrones; a map, rankings and a JSON API.
+- [PDataHub](https://github.com/pdatahub/pdatahub): a self-hosted MCP hub that lets AI agents reach personal data (calendar, mail, chat) without handing OAuth tokens to a vendor. Every tool call is approved on your phone, grants are time-bounded, and every request is written to an audit log. Tokens stay encrypted on your own hardware, and two hubs can delegate a single tool to each other with signed, revocable grants. Open source under MIT, with an Android app and plugins for Google Calendar, Gmail and Slack. Landing page: https://pdatahub.github.io/pdatahub-site/
 - Riply: inbound lead qualification built on top of agentsmarket pipelines. It runs an LLM conversation with a lead — on Telegram, WhatsApp or any other external source you can connect — and writes the result into the client's CRM (Bitrix24, HubSpot, Pipedrive or a custom webhook).
 - Core OS: a self-hosted workplace for a team where one employee record drives sign-in, files, tasks, passwords, boards and an AI assistant over MCP. In private development.
 - Timeconomy: a Python prototype of a decentralised economy based on Marx's labour theory of value, where the value of a product is the deterministic sum of labour time across its entire production chain. No money, no market, no proof-of-work; the goal is zero-work.
