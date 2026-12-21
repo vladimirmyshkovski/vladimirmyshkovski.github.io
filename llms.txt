@@ -1,10 +1,10 @@
 # Vladimir Myshkovski
 
-> Software engineer and founder in Minsk. I build software and arguments that show their work.
+> Software engineer and founder in Minsk. I build software that shows its work.
 
 ## About
 
-Vladimir Myshkovski is a software engineer and founder: a contributor to the V programming language, author of Loop, founder of agentsmarket and CityGap, and an independent researcher in Marxist philosophy and the philosophy of science. After hours he makes music and experiments with AI-generated content for social media.
+Vladimir Myshkovski is a software engineer and founder: a contributor to the V programming language, author of Loop, founder of agentsmarket and CityGap, and an independent researcher in Marxist philosophy and the philosophy of science. Outside work he makes music, experiments with AI-generated content for social media, and has designed and sewn clothes.
 
 ## Work
 
