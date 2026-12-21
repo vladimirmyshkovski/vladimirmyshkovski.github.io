@@ -1,6 +1,6 @@
 # vladimirmyshkovski.github.io
 
-Personal site of Vladimir Myshkovski — plain HTML and CSS, no JavaScript, no build step.
+Personal site of Vladimir Myshkovski — plain HTML and CSS, no build step.
 
 Live at <https://vladimirmyshkovski.github.io>.
 
@@ -12,3 +12,5 @@ Live at <https://vladimirmyshkovski.github.io>.
 - `images/` — portrait and favicon
 - `scripts/update_v_prs.py` — updates the merged V pull request count in `index.html`
 - `.github/workflows/update-v-prs.yml` — daily GitHub Action that fetches the count from GitHub and commits it if changed
+
+The only JavaScript on the page is the GoatCounter analytics snippet in `index.html`.
